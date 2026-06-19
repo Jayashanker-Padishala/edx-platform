@@ -6,90 +6,90 @@
 #
 accessible-pygments==0.0.5
     # via
-    #   -r requirements/edx/doc.txt
+    #   -r doc.txt
     #   pydata-sphinx-theme
 acid-xblock==0.4.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 aiohappyeyeballs==2.6.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   aiohttp
-aiohttp==3.13.5
+aiohttp==3.14.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   geoip2
 aiosignal==1.4.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   aiohttp
 alabaster==1.0.0
     # via
-    #   -r requirements/edx/doc.txt
+    #   -r doc.txt
     #   sphinx
 amqp==5.3.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   kombu
 analytics-python==1.4.post1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 aniso8601==10.0.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-tincan-py35
     #   tincan
 annotated-doc==0.0.4
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   fastapi
 annotated-types==0.7.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   pydantic
 anyio==4.13.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   httpx
     #   starlette
 appdirs==1.4.4
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   fs
 asgiref==3.11.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   django
     #   django-cors-headers
     #   django-countries
 asn1crypto==1.5.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   snowflake-connector-python
 astroid==4.0.4
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -c ../constraints.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   pylint
     #   pylint-celery
     #   sphinx-autoapi
 attrs==26.1.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   aiohttp
     #   edx-ace
     #   jsonschema
@@ -100,39 +100,39 @@ attrs==26.1.0
     #   referencing
 babel==2.18.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   enmerkar
     #   enmerkar-underscore
     #   pydata-sphinx-theme
     #   sphinx
 backoff==1.10.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   analytics-python
 bcrypt==5.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   paramiko
 beautifulsoup4==4.14.3
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   openedx-forum
     #   pydata-sphinx-theme
     #   pynliner
     #   xblocks-contrib
 billiard==4.2.4
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   celery
 bleach[css]==6.3.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
     #   lti-consumer-xblock
     #   openedx-django-wiki
@@ -141,58 +141,58 @@ bleach[css]==6.3.0
     #   xblock-poll
 boto3==1.42.94
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   django-ses
     #   fs-s3fs
     #   ora2
     #   snowflake-connector-python
 botocore==1.42.94
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   boto3
     #   s3transfer
     #   snowflake-connector-python
 bracex==2.6
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   wcmatch
 bridgekeeper==0.9
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 build==1.4.4
     # via
-    #   -r requirements/pip-tools.txt
+    #   -r ../pip-tools.txt
     #   pip-tools
 cachecontrol==0.14.4
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   firebase-admin
 cachetools==7.0.6
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edxval
     #   tox
 camel-converter[pydantic]==5.1.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   meilisearch
 casbin-django-orm-adapter==1.7.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   openedx-authz
 celery==5.6.3
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -c ../constraints.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   django-celery-results
     #   django-user-tasks
     #   edx-celeryutils
@@ -202,8 +202,8 @@ celery==5.6.3
     #   openedx-core
 certifi==2026.4.22
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   elasticsearch
     #   httpcore
     #   httpx
@@ -211,35 +211,35 @@ certifi==2026.4.22
     #   snowflake-connector-python
 cffi==2.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   cryptography
     #   pynacl
 chardet==7.4.3
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   diff-cover
     #   encutils
     #   pysrt
 charset-normalizer==3.4.7
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   requests
     #   snowflake-connector-python
 chem==2.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   xblocks-contrib
 click==8.3.3
     # via
-    #   -r requirements/edx/assets.txt
-    #   -r requirements/edx/development.in
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
-    #   -r requirements/pip-tools.txt
+    #   -r ../pip-tools.txt
+    #   -r assets.txt
+    #   -r development.in
+    #   -r doc.txt
+    #   -r testing.txt
     #   celery
     #   click-didyoumean
     #   click-log
@@ -255,51 +255,51 @@ click==8.3.3
     #   uvicorn
 click-didyoumean==0.3.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   celery
 click-log==0.4.0
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   edx-lint
 click-plugins==1.1.1.2
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   celery
 click-repl==0.3.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   celery
 code-annotations==3.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
     #   edx-lint
     #   edx-toggles
 codejail-includes==2.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 colorama==0.4.6
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   tox
 coverage[toml]==7.13.5
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   pytest-cov
 crowdsourcehinter-xblock==1.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 cryptography==45.0.7
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -c ../constraints.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   django-fernet-fields-v2
     #   edx-enterprise
     #   google-auth
@@ -311,44 +311,44 @@ cryptography==45.0.7
     #   snowflake-connector-python
 cssselect==1.4.0
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   pyquery
 cssutils==2.14.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   pynliner
 ddt==1.7.2
-    # via -r requirements/edx/testing.txt
+    # via -r testing.txt
 deepmerge==2.0
     # via
-    #   -r requirements/edx/doc.txt
+    #   -r doc.txt
     #   sphinxcontrib-openapi
 defusedxml==0.7.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   djangorestframework-xml
     #   ora2
     #   python3-openid
     #   social-auth-core
     #   xblocks-contrib
 diff-cover==10.2.0
-    # via -r requirements/edx/testing.txt
+    # via -r testing.txt
 dill==0.4.1
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   pylint
 distlib==0.4.0
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   virtualenv
 django==5.2.13
     # via
-    #   -c requirements/common_constraints.txt
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -c ../common_constraints.txt
+    #   -c ../constraints.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   casbin-django-orm-adapter
     #   django-appconf
     #   django-autocomplete-light
@@ -426,47 +426,47 @@ django==5.2.13
     #   xss-utils
 django-appconf==1.2.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   django-statici18n
 django-autocomplete-light==4.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 django-cache-memoize==0.2.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
 django-celery-results==2.6.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 django-classy-tags==4.1.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   django-sekizai
 django-config-models==3.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
     #   enterprise-integrated-channels
     #   lti-consumer-xblock
 django-cors-headers==4.9.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 django-countries==8.2.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
 django-crum==0.7.9
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-django-utils
     #   edx-enterprise
     #   edx-proctoring
@@ -476,39 +476,39 @@ django-crum==0.7.9
     #   super-csv
 django-debug-toolbar==5.2.0
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/development.in
+    #   -c ../constraints.txt
+    #   -r development.in
 django-fernet-fields-v2==0.9
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
     #   enterprise-integrated-channels
 django-filter==25.2
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
     #   lti-consumer-xblock
 django-ipware==7.0.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
     #   edx-proctoring
 django-js-asset==3.1.2
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   django-mptt
 django-method-override==1.0.4
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 django-model-utils==5.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   django-user-tasks
     #   edx-bulk-grades
     #   edx-celeryutils
@@ -526,57 +526,57 @@ django-model-utils==5.0.0
     #   super-csv
 django-mptt==0.18.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   openedx-django-wiki
 django-multi-email-field==0.8.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
 django-mysql==4.19.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 django-oauth-toolkit==1.7.1
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -c ../constraints.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
     #   enterprise-integrated-channels
 django-object-actions==5.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
     #   enterprise-integrated-channels
 django-pipeline==4.1.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 django-push-notifications==3.3.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-ace
 django-ratelimit==4.1.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 django-sekizai==4.1.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   openedx-django-wiki
 django-ses==4.7.2
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 django-simple-history==3.11.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
     #   edx-organizations
     #   edx-proctoring
@@ -584,31 +584,31 @@ django-simple-history==3.11.0
     #   ora2
 django-statici18n==2.7.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   lti-consumer-xblock
     #   xblock-drag-and-drop-v2
     #   xblock-poll
 django-storages==1.14.6
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edxval
 django-stubs[compatible-mypy]==5.2.9
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/development.in
+    #   -c ../constraints.txt
+    #   -r development.in
     #   djangorestframework-stubs
 django-stubs-ext==6.0.3
     # via django-stubs
 django-user-tasks==4.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 django-waffle==5.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-django-utils
     #   edx-drf-extensions
     #   edx-enterprise
@@ -617,13 +617,13 @@ django-waffle==5.0.0
     #   openedx-authz
 django-webpack-loader==3.2.3
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-proctoring
 djangorestframework==3.17.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   django-config-models
     #   django-user-tasks
     #   drf-jwt
@@ -642,95 +642,95 @@ djangorestframework==3.17.1
     #   ora2
     #   super-csv
 djangorestframework-stubs==3.16.9
-    # via -r requirements/edx/development.in
+    # via -r development.in
 djangorestframework-xml==2.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
 dnspython==2.8.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   pymongo
 docutils==0.22.4
     # via
-    #   -r requirements/edx/doc.txt
+    #   -r doc.txt
     #   pydata-sphinx-theme
     #   sphinx
     #   sphinx-mdinclude
 done-xblock==3.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 drf-jwt==1.19.2
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-drf-extensions
 drf-spectacular==0.29.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 drf-yasg==1.21.15
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   django-user-tasks
     #   edx-api-doc-tools
 edx-ace==1.15.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 edx-api-doc-tools==3.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   openedx-authz
 edx-auth-backends==5.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 edx-bulk-grades==2.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   staff-graded-xblock
 edx-ccx-keys==2.0.2
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   lti-consumer-xblock
     #   openedx-authz
     #   openedx-events
 edx-celeryutils==2.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   super-csv
 edx-codejail==4.1.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   xblocks-contrib
 edx-completion==5.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 edx-django-release-util==1.5.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-submissions
     #   edxval
 edx-django-sites-extensions==6.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 edx-django-utils==8.0.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   django-config-models
     #   edx-ace
     #   edx-auth-backends
@@ -750,8 +750,8 @@ edx-django-utils==8.0.1
     #   xblocks-contrib
 edx-drf-extensions==10.6.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-completion
     #   edx-enterprise
     #   edx-organizations
@@ -764,32 +764,32 @@ edx-drf-extensions==10.6.0
     #   openedx-core
 edx-enterprise==7.0.7
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -c ../constraints.txt
+    #   -r doc.txt
+    #   -r testing.txt
 edx-event-bus-kafka==6.1.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 edx-event-bus-redis==1.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 edx-i18n-tools==2.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   ora2
 edx-lint==6.0.0
-    # via -r requirements/edx/testing.txt
+    # via -r testing.txt
 edx-milestones==2.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 edx-opaque-keys[django]==4.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-bulk-grades
     #   edx-ccx-keys
     #   edx-completion
@@ -808,51 +808,51 @@ edx-opaque-keys[django]==4.0.0
     #   xblocks-contrib
 edx-organizations==8.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   openedx-authz
     #   openedx-core
 edx-proctoring==5.2.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 edx-rbac==3.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
     #   enterprise-integrated-channels
 edx-rest-api-client==7.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
     #   edx-proctoring
     #   enterprise-integrated-channels
 edx-search==5.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   openedx-forum
 edx-sga==0.28.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 edx-submissions==4.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   ora2
     #   xblocks-contrib
 edx-tincan-py35==2.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   enterprise-integrated-channels
 edx-toggles==6.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-auth-backends
     #   edx-completion
     #   edx-enterprise
@@ -865,235 +865,235 @@ edx-toggles==6.0.0
     #   xblocks-contrib
 edx-when==4.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-proctoring
 edxval==4.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   xblocks-contrib
 elasticsearch==7.9.1
     # via
-    #   -c requirements/common_constraints.txt
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -c ../common_constraints.txt
+    #   -c ../constraints.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-search
     #   openedx-forum
 encutils==1.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   cssutils
 enmerkar==0.7.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   enmerkar-underscore
 enmerkar-underscore==2.4.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 enterprise-integrated-channels==0.1.57
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 event-tracking==4.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-completion
     #   edx-proctoring
     #   edx-search
 execnet==2.1.2
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   pytest-xdist
 factory-boy==3.3.3
-    # via -r requirements/edx/testing.txt
+    # via -r testing.txt
 faker==40.15.0
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   factory-boy
 fastapi==0.136.1
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   pact-python
 fastavro==1.12.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   openedx-events
 filelock==3.29.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   python-discovery
     #   snowflake-connector-python
     #   tox
     #   virtualenv
 firebase-admin==7.4.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-ace
 freezegun==1.5.5
-    # via -r requirements/edx/testing.txt
+    # via -r testing.txt
 frozenlist==1.8.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   aiohttp
     #   aiosignal
 fs==2.4.16
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   fs-s3fs
     #   openedx-django-pyfs
     #   xblock
     #   xblocks-contrib
 fs-s3fs==1.1.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   openedx-django-pyfs
 geoip2==5.2.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 gitdb==4.0.12
     # via
-    #   -r requirements/edx/doc.txt
+    #   -r doc.txt
     #   gitpython
 gitpython==3.1.47
-    # via -r requirements/edx/doc.txt
+    # via -r doc.txt
 glob2==0.7
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 google-api-core[grpc]==2.30.3
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   firebase-admin
     #   google-cloud-core
     #   google-cloud-firestore
     #   google-cloud-storage
 google-auth==2.49.2
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   google-api-core
     #   google-cloud-core
     #   google-cloud-firestore
     #   google-cloud-storage
 google-cloud-core==2.5.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   google-cloud-firestore
     #   google-cloud-storage
 google-cloud-firestore==2.27.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   firebase-admin
 google-cloud-storage==3.10.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   firebase-admin
 google-crc32c==1.8.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   google-cloud-storage
     #   google-resumable-media
 google-resumable-media==2.8.2
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   google-cloud-storage
 googleapis-common-protos==1.74.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   google-api-core
     #   grpcio-status
 grimp==3.14
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   import-linter
 grpcio==1.80.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   google-api-core
     #   google-cloud-firestore
     #   grpcio-status
 grpcio-status==1.80.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   google-api-core
 gunicorn==25.3.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 h11==0.16.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   httpcore
     #   uvicorn
 h2==4.3.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   httpx
 help-tokens==4.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 hpack==4.1.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   h2
 html5lib==1.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   ora2
     #   xblocks-contrib
 httpcore==1.0.9
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   httpx
 httpretty==1.1.4
-    # via -r requirements/edx/testing.txt
+    # via -r testing.txt
 httpx[http2]==0.28.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   firebase-admin
     #   typesense
 hyperframe==6.1.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   h2
 icalendar==7.0.3
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 idna==3.13
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   anyio
     #   httpx
     #   optimizely-sdk
@@ -1102,70 +1102,70 @@ idna==3.13
     #   yarl
 imagesize==2.0.0
     # via
-    #   -r requirements/edx/doc.txt
+    #   -r doc.txt
     #   sphinx
 import-linter==2.11
-    # via -r requirements/edx/testing.txt
+    # via -r testing.txt
 importlib-metadata==9.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 inflection==0.5.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   drf-spectacular
     #   drf-yasg
 iniconfig==2.3.0
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   pytest
 invoke==3.0.3
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   paramiko
 ipaddress==1.0.23
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 isodate==0.7.2
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   python3-saml
 isort==8.0.1
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   pylint
 jinja2==3.1.6
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   code-annotations
     #   diff-cover
     #   sphinx
     #   sphinx-autoapi
 jmespath==1.1.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   boto3
     #   botocore
 joblib==1.5.3
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   nltk
 jsondiff==2.2.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
 jsonfield==3.2.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-celeryutils
     #   edx-enterprise
     #   edx-proctoring
@@ -1175,35 +1175,35 @@ jsonfield==3.2.0
     #   ora2
 jsonschema==4.26.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   drf-spectacular
     #   optimizely-sdk
     #   sphinxcontrib-openapi
 jsonschema-specifications==2025.9.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   jsonschema
 jwcrypto==1.5.7
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   django-oauth-toolkit
     #   pylti1p3
 kombu==5.6.2
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   celery
 laboratory==1.0.2
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 lazy==1.6
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   acid-xblock
     #   lti-consumer-xblock
     #   ora2
@@ -1212,17 +1212,17 @@ librt==0.9.0
     # via mypy
 libsass==0.10.0
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/assets.txt
+    #   -c ../constraints.txt
+    #   -r assets.txt
 lti-consumer-xblock==11.0.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 lxml[html-clean]==5.3.2
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -c ../constraints.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
     #   edx-i18n-tools
     #   edxval
@@ -1238,36 +1238,36 @@ lxml[html-clean]==5.3.2
     #   xmlsec
 lxml-html-clean==0.4.4
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   lxml
 mailsnake==1.6.4
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 mako==1.3.11
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   acid-xblock
     #   lti-consumer-xblock
     #   xblock
     #   xblock-utils
 markdown==3.10.2
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   openedx-django-wiki
     #   staff-graded-xblock
     #   xblock-poll
 markdown-it-py==4.0.0
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   rich
 markupsafe==3.0.3
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   chem
     #   jinja2
     #   mako
@@ -1276,89 +1276,89 @@ markupsafe==3.0.3
     #   xblocks-contrib
 maxminddb==3.1.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   geoip2
 mccabe==0.7.0
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   pylint
 mdurl==0.1.2
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   markdown-it-py
 meilisearch==0.41.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-search
 mistune==3.2.0
     # via
-    #   -r requirements/edx/doc.txt
+    #   -r doc.txt
     #   sphinx-mdinclude
 mock==5.2.0
-    # via -r requirements/edx/testing.txt
+    # via -r testing.txt
 mongoengine==0.29.3
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 monotonic==1.6
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   analytics-python
 more-itertools==11.0.2
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   cssutils
 mpmath==1.3.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   sympy
 msgpack==1.1.2
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   cachecontrol
 multidict==6.7.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   aiohttp
     #   yarl
 mypy==1.19.1
     # via
-    #   -r requirements/edx/development.in
+    #   -r development.in
     #   django-stubs
 mypy-extensions==1.1.0
     # via mypy
 mysqlclient==2.2.8
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   openedx-forum
 nh3==0.3.4
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   xblocks-contrib
 nltk==3.9.4
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   chem
 nodeenv==1.10.0
     # via
-    #   -r requirements/edx/assets.txt
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r assets.txt
+    #   -r doc.txt
+    #   -r testing.txt
 numpy==1.26.4
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -c ../constraints.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   chem
     #   openedx-calc
     #   scipy
@@ -1366,8 +1366,8 @@ numpy==1.26.4
     #   xblocks-contrib
 oauthlib==3.3.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   django-oauth-toolkit
     #   lti-consumer-xblock
     #   requests-oauthlib
@@ -1375,47 +1375,47 @@ oauthlib==3.3.1
     #   xblocks-contrib
 olxcleaner==0.3.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 openedx-atlas==0.7.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
     #   enterprise-integrated-channels
     #   openedx-authz
     #   openedx-forum
 openedx-authz==1.14.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 openedx-calc==5.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   xblocks-contrib
 openedx-core==0.44.0
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -c ../constraints.txt
+    #   -r doc.txt
+    #   -r testing.txt
 openedx-django-pyfs==4.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   xblock
 openedx-django-require==3.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 openedx-django-wiki==3.1.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 openedx-events==11.2.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
     #   edx-event-bus-kafka
     #   edx-event-bus-redis
@@ -1426,28 +1426,28 @@ openedx-events==11.2.0
     #   ora2
 openedx-filters==3.1.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
     #   lti-consumer-xblock
     #   ora2
 openedx-forum==0.4.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 optimizely-sdk==5.4.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 ora2==7.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 packaging==26.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
-    #   -r requirements/pip-tools.txt
+    #   -r ../pip-tools.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   build
     #   drf-yasg
     #   gunicorn
@@ -1460,25 +1460,25 @@ packaging==26.1
     #   wheel
 pact-python==1.6.0
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/testing.txt
+    #   -c ../constraints.txt
+    #   -r testing.txt
 paramiko==4.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
 path==16.11.0
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -c ../constraints.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-i18n-tools
     #   path-py
     #   xblocks-contrib
 path-py==12.5.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
     #   ora2
     #   staff-graded-xblock
@@ -1486,30 +1486,30 @@ pathspec==1.1.0
     # via mypy
 pgpy==0.6.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
 picobox==4.0.0
     # via
-    #   -r requirements/edx/doc.txt
+    #   -r doc.txt
     #   sphinxcontrib-openapi
 piexif==1.1.3
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 pillow==12.2.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
     #   edx-organizations
     #   edxval
 pip-tools==7.5.3
-    # via -r requirements/pip-tools.txt
+    # via -r ../pip-tools.txt
 platformdirs==4.9.6
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   pylint
     #   python-discovery
     #   snowflake-connector-python
@@ -1517,37 +1517,37 @@ platformdirs==4.9.6
     #   virtualenv
 pluggy==1.6.0
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   diff-cover
     #   pytest
     #   pytest-cov
     #   tox
 polib==1.2.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-i18n-tools
 prompt-toolkit==3.0.52
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   click-repl
 propcache==0.4.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   aiohttp
     #   yarl
 proto-plus==1.27.2
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   google-api-core
     #   google-cloud-firestore
 protobuf==6.33.6
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   google-api-core
     #   google-cloud-firestore
     #   googleapis-common-protos
@@ -1555,68 +1555,68 @@ protobuf==6.33.6
     #   proto-plus
 psutil==7.2.2
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-django-utils
     #   pact-python
     #   pytest-xdist
 psycopg2-binary==2.9.12
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 py==1.11.0
-    # via -r requirements/edx/testing.txt
+    # via -r testing.txt
 pyasn1==0.6.3
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   pgpy
     #   pyasn1-modules
 pyasn1-modules==0.4.2
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   google-auth
 pycasbin==2.8.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   casbin-django-orm-adapter
     #   openedx-authz
 pycountry==26.2.16
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 pycparser==3.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   cffi
 pycryptodomex==3.23.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-proctoring
     #   lti-consumer-xblock
 pydantic==2.13.3
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   camel-converter
     #   fastapi
 pydantic-core==2.46.3
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   pydantic
 pydata-sphinx-theme==0.16.1
     # via
-    #   -r requirements/edx/doc.txt
+    #   -r doc.txt
     #   sphinx-book-theme
 pygments==2.20.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   accessible-pygments
     #   diff-cover
     #   pydata-sphinx-theme
@@ -1625,8 +1625,8 @@ pygments==2.20.0
     #   sphinx-mdinclude
 pyjwt[crypto]==2.12.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   drf-jwt
     #   edx-auth-backends
     #   edx-drf-extensions
@@ -1639,12 +1639,12 @@ pyjwt[crypto]==2.12.1
     #   social-auth-core
 pylatexenc==2.10
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   olxcleaner
 pylint==4.0.5
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   edx-lint
     #   pylint-celery
     #   pylint-django
@@ -1652,82 +1652,82 @@ pylint==4.0.5
     #   pylint-pytest
 pylint-celery==0.3
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   edx-lint
 pylint-django==2.7.0
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   edx-lint
 pylint-plugin-utils==0.9.0
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   pylint-celery
     #   pylint-django
 pylint-pytest==1.1.8
-    # via -r requirements/edx/testing.txt
+    # via -r testing.txt
 pylti1p3==2.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 pymemcache==4.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 pymongo==4.4.0
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -c ../constraints.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-opaque-keys
     #   event-tracking
     #   mongoengine
     #   openedx-forum
 pynacl==1.6.2
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-django-utils
     #   paramiko
 pynliner==0.8.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 pyopenssl==25.3.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   snowflake-connector-python
 pyparsing==3.3.2
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   chem
     #   openedx-calc
     #   xblocks-contrib
 pyproject-api==1.10.0
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   tox
 pyproject-hooks==1.2.0
     # via
-    #   -r requirements/pip-tools.txt
+    #   -r ../pip-tools.txt
     #   build
     #   pip-tools
 pyquery==2.0.1
-    # via -r requirements/edx/testing.txt
+    # via -r testing.txt
 pyrsistent==0.20.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   optimizely-sdk
 pysrt==1.1.2
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edxval
 pytest==8.2.0
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   pylint-pytest
     #   pytest-attrib
     #   pytest-cov
@@ -1738,27 +1738,27 @@ pytest==8.2.0
     #   pytest-reportlog
     #   pytest-xdist
 pytest-attrib==0.1.3
-    # via -r requirements/edx/testing.txt
+    # via -r testing.txt
 pytest-cov==7.1.0
-    # via -r requirements/edx/testing.txt
+    # via -r testing.txt
 pytest-django==4.12.0
-    # via -r requirements/edx/testing.txt
+    # via -r testing.txt
 pytest-json-report==1.5.0
-    # via -r requirements/edx/testing.txt
+    # via -r testing.txt
 pytest-metadata==3.1.1
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   pytest-json-report
 pytest-randomly==4.1.0
-    # via -r requirements/edx/testing.txt
+    # via -r testing.txt
 pytest-reportlog==1.0.0
-    # via -r requirements/edx/testing.txt
+    # via -r testing.txt
 pytest-xdist[psutil]==3.8.0
-    # via -r requirements/edx/testing.txt
+    # via -r testing.txt
 python-dateutil==2.9.0.post0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   analytics-python
     #   botocore
     #   celery
@@ -1772,37 +1772,37 @@ python-dateutil==2.9.0.post0
     #   xblock
 python-discovery==1.2.2
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   tox
     #   virtualenv
 python-ipware==3.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   django-ipware
 python-slugify==8.0.4
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   code-annotations
 python-swiftclient==4.10.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   ora2
 python3-openid==3.2.0 ; python_version >= "3"
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   social-auth-core
 python3-saml==1.16.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 pytz==2026.1.post1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   drf-yasg
     #   edx-completion
     #   edx-enterprise
@@ -1819,14 +1819,14 @@ pytz==2026.1.post1
     #   xblocks-contrib
 pyuca==1.2
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 pywatchman==3.0.0
-    # via -r requirements/edx/development.in
+    # via -r development.in
 pyyaml==6.0.3
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   code-annotations
     #   drf-spectacular
     #   drf-yasg
@@ -1838,33 +1838,33 @@ pyyaml==6.0.3
     #   xblock
 random2==1.0.2
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   xblocks-contrib
 recommender-xblock==5.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 redis==7.4.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   walrus
 referencing==0.37.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   jsonschema
     #   jsonschema-specifications
 regex==2026.4.4
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   nltk
 requests==2.33.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   analytics-python
     #   cachecontrol
     #   django-oauth-toolkit
@@ -1893,78 +1893,78 @@ requests==2.33.1
     #   xblocks-contrib
 requests-oauthlib==2.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   social-auth-core
 rich==15.0.0
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   import-linter
 roman-numerals==4.1.0
     # via
-    #   -r requirements/edx/doc.txt
+    #   -r doc.txt
     #   sphinx
 rpds-py==0.30.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   jsonschema
     #   referencing
 ruff==0.15.11
-    # via -r requirements/edx/testing.txt
+    # via -r testing.txt
 rules==3.5
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
     #   edx-proctoring
     #   openedx-core
 s3transfer==0.16.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   boto3
 sailthru-client==2.2.3
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-ace
 scipy==1.17.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   chem
 semantic-version==2.10.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-drf-extensions
 shapely==2.1.2
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   xblocks-contrib
 simpleeval==1.0.7
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   pycasbin
 simplejson==4.1.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   sailthru-client
     #   super-csv
     #   xblock
     #   xblock-utils
     #   xblocks-contrib
 singledispatch==4.1.2
-    # via -r requirements/edx/testing.txt
+    # via -r testing.txt
 six==1.17.0
     # via
-    #   -r requirements/edx/assets.txt
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r assets.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   analytics-python
     #   crowdsourcehinter-xblock
     #   edx-ace
@@ -1984,56 +1984,56 @@ six==1.17.0
     #   python-dateutil
 slumber==0.7.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-bulk-grades
     #   edx-enterprise
     #   enterprise-integrated-channels
 smmap==5.0.3
     # via
-    #   -r requirements/edx/doc.txt
+    #   -r doc.txt
     #   gitdb
 snowballstemmer==3.0.1
     # via
-    #   -r requirements/edx/doc.txt
+    #   -r doc.txt
     #   sphinx
 snowflake-connector-python==4.3.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
     #   enterprise-integrated-channels
 social-auth-app-django==5.4.1
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -c ../constraints.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-auth-backends
     #   edx-enterprise
 social-auth-core==4.8.7
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-auth-backends
     #   social-auth-app-django
 sorl-thumbnail==13.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   openedx-django-wiki
 sortedcontainers==2.4.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   snowflake-connector-python
 soupsieve==2.8.3
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   beautifulsoup4
 sphinx==9.1.0
     # via
-    #   -r requirements/edx/doc.txt
+    #   -r doc.txt
     #   pydata-sphinx-theme
     #   sphinx-autoapi
     #   sphinx-book-theme
@@ -2045,68 +2045,68 @@ sphinx==9.1.0
     #   sphinxext-rediraffe
 sphinx-autoapi==3.6.0
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/doc.txt
+    #   -c ../constraints.txt
+    #   -r doc.txt
 sphinx-book-theme==1.2.0
-    # via -r requirements/edx/doc.txt
+    # via -r doc.txt
 sphinx-design==0.7.0
-    # via -r requirements/edx/doc.txt
+    # via -r doc.txt
 sphinx-mdinclude==0.6.2
     # via
-    #   -r requirements/edx/doc.txt
+    #   -r doc.txt
     #   sphinxcontrib-openapi
 sphinx-reredirects==1.1.0
-    # via -r requirements/edx/doc.txt
+    # via -r doc.txt
 sphinxcontrib-applehelp==2.0.0
     # via
-    #   -r requirements/edx/doc.txt
+    #   -r doc.txt
     #   sphinx
 sphinxcontrib-devhelp==2.0.0
     # via
-    #   -r requirements/edx/doc.txt
+    #   -r doc.txt
     #   sphinx
 sphinxcontrib-htmlhelp==2.1.0
     # via
-    #   -r requirements/edx/doc.txt
+    #   -r doc.txt
     #   sphinx
 sphinxcontrib-httpdomain==2.0.0
     # via
-    #   -r requirements/edx/doc.txt
+    #   -r doc.txt
     #   sphinxcontrib-openapi
 sphinxcontrib-jsmath==1.0.1
     # via
-    #   -r requirements/edx/doc.txt
+    #   -r doc.txt
     #   sphinx
 sphinxcontrib-openapi==0.9.0
-    # via -r requirements/edx/doc.txt
+    # via -r doc.txt
 sphinxcontrib-qthelp==2.0.0
     # via
-    #   -r requirements/edx/doc.txt
+    #   -r doc.txt
     #   sphinx
 sphinxcontrib-serializinghtml==2.0.0
     # via
-    #   -r requirements/edx/doc.txt
+    #   -r doc.txt
     #   sphinx
 sphinxext-rediraffe==0.3.0
-    # via -r requirements/edx/doc.txt
+    # via -r doc.txt
 sqlparse==0.5.5
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   django
     #   django-debug-toolbar
 staff-graded-xblock==4.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
-starlette==1.0.0
+    #   -r doc.txt
+    #   -r testing.txt
+starlette==1.3.1
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   fastapi
 stevedore==5.7.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   code-annotations
     #   edx-ace
     #   edx-django-utils
@@ -2114,68 +2114,69 @@ stevedore==5.7.0
     #   edx-opaque-keys
 super-csv==5.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-bulk-grades
 sympy==1.14.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   openedx-calc
 testfixtures==11.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
 text-unidecode==1.3
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   python-slugify
 tincan==1.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
 tinycss2==1.4.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   bleach
 tomli-w==1.2.0
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   tox
 tomlkit==0.14.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   openedx-core
     #   pylint
     #   snowflake-connector-python
 tox==4.53.0
-    # via -r requirements/edx/testing.txt
+    # via -r testing.txt
 tqdm==4.67.3
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   nltk
 types-pyyaml==6.0.12.20260408
     # via
     #   django-stubs
     #   djangorestframework-stubs
 types-requests==2.33.0.20260408
-    # via -r requirements/edx/development.in
+    # via -r development.in
 typesense==2.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-search
     #   openedx-forum
 typing-extensions==4.15.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
+    #   aiohttp
     #   aiosignal
     #   anyio
     #   beautifulsoup4
@@ -2203,43 +2204,43 @@ typing-extensions==4.15.0
     #   typing-inspection
 typing-inspection==0.4.2
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   fastapi
     #   pydantic
 tzdata==2026.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   icalendar
     #   kombu
 tzlocal==5.3.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   celery
 unicodecsv==0.14.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-enterprise
     #   enterprise-integrated-channels
 unicodeit==0.7.5
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 unidiff==0.7.5
-    # via -r requirements/edx/testing.txt
+    # via -r testing.txt
 uritemplate==4.2.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   drf-spectacular
     #   drf-yasg
 urllib3==2.6.3
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   botocore
     #   elasticsearch
     #   pact-python
@@ -2247,47 +2248,47 @@ urllib3==2.6.3
     #   types-requests
 uvicorn==0.46.0
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   pact-python
 vine==5.1.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   amqp
     #   celery
     #   kombu
 virtualenv==21.2.4
     # via
-    #   -r requirements/edx/testing.txt
+    #   -r testing.txt
     #   tox
 voluptuous==0.16.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   ora2
 vulture==2.16
-    # via -r requirements/edx/development.in
+    # via -r development.in
 walrus==0.9.8
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-event-bus-redis
 watchdog==6.0.0
-    # via -r requirements/edx/development.in
+    # via -r development.in
 wcmatch==10.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   pycasbin
 wcwidth==0.6.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   prompt-toolkit
 web-fragments==4.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   crowdsourcehinter-xblock
     #   edx-sga
     #   staff-graded-xblock
@@ -2296,33 +2297,33 @@ web-fragments==4.0.0
     #   xblocks-contrib
 webencodings==0.5.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   bleach
     #   html5lib
     #   tinycss2
 webob==1.8.9
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   xblock
     #   xblocks-contrib
 wheel==0.47.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
-    #   -r requirements/pip-tools.txt
+    #   -r ../pip-tools.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   django-pipeline
     #   pip-tools
 wrapt==2.1.2
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   xblocks-contrib
 xblock[django]==6.1.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   acid-xblock
     #   crowdsourcehinter-xblock
     #   done-xblock
@@ -2338,45 +2339,45 @@ xblock[django]==6.1.0
     #   xblocks-contrib
 xblock-drag-and-drop-v2==5.0.5
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 xblock-google-drive==0.8.2
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 xblock-poll==1.15.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 xblock-utils==4.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   edx-sga
     #   xblock-poll
 xblocks-contrib==0.16.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 xmlsec==1.3.14
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -c ../constraints.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   python3-saml
 xss-utils==1.0.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
 yarl==1.23.0
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   aiohttp
 zipp==3.23.1
     # via
-    #   -r requirements/edx/doc.txt
-    #   -r requirements/edx/testing.txt
+    #   -r doc.txt
+    #   -r testing.txt
     #   importlib-metadata
 
 # The following packages are considered to be unsafe in a requirements file:
