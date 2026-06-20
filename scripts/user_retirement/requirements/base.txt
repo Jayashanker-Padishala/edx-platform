@@ -9,9 +9,9 @@ asgiref==3.11.1
 attrs==26.1.0
     # via zeep
 backoff==2.2.1
-    # via -r scripts/user_retirement/requirements/base.in
+    # via -r base.in
 boto3==1.42.94
-    # via -r scripts/user_retirement/requirements/base.in
+    # via -r base.in
 botocore==1.42.94
     # via
     #   boto3
@@ -26,17 +26,17 @@ charset-normalizer==3.4.7
     # via requests
 click==8.3.3
     # via
-    #   -r scripts/user_retirement/requirements/base.in
+    #   -r base.in
     #   edx-django-utils
 cryptography==45.0.7
     # via
-    #   -c requirements/constraints.txt
+    #   -c ../../../requirements/constraints.txt
     #   google-auth
     #   pyjwt
 django==5.2.13
     # via
-    #   -c requirements/common_constraints.txt
-    #   -c requirements/constraints.txt
+    #   -c ../../../requirements/common_constraints.txt
+    #   -c ../../../requirements/constraints.txt
     #   django-crum
     #   django-waffle
     #   edx-django-utils
@@ -47,11 +47,11 @@ django-waffle==5.0.0
 edx-django-utils==8.0.1
     # via edx-rest-api-client
 edx-rest-api-client==7.0.0
-    # via -r scripts/user_retirement/requirements/base.in
+    # via -r base.in
 google-api-core==2.30.3
     # via google-api-python-client
 google-api-python-client==2.194.0
-    # via -r scripts/user_retirement/requirements/base.in
+    # via -r base.in
 google-auth==2.49.2
     # via
     #   google-api-core
@@ -70,14 +70,14 @@ idna==3.13
 isodate==0.7.2
     # via zeep
 jenkinsapi==0.3.23
-    # via -r scripts/user_retirement/requirements/base.in
+    # via -r base.in
 jmespath==1.1.0
     # via
     #   boto3
     #   botocore
 lxml==5.3.2
     # via
-    #   -c requirements/constraints.txt
+    #   -c ../../../requirements/constraints.txt
     #   zeep
 more-itertools==11.0.2
     # via simple-salesforce
@@ -98,7 +98,7 @@ pyasn1-modules==0.4.2
     # via google-auth
 pycparser==3.0
     # via cffi
-pyjwt[crypto]==2.12.1
+pyjwt[crypto]==2.13.0
     # via
     #   edx-rest-api-client
     #   simple-salesforce
@@ -113,10 +113,10 @@ pytz==2026.1.post1
     #   jenkinsapi
     #   zeep
 pyyaml==6.0.3
-    # via -r scripts/user_retirement/requirements/base.in
+    # via -r base.in
 requests==2.33.1
     # via
-    #   -r scripts/user_retirement/requirements/base.in
+    #   -r base.in
     #   edx-rest-api-client
     #   google-api-core
     #   jenkinsapi
@@ -131,9 +131,9 @@ requests-toolbelt==1.0.0
 s3transfer==0.16.1
     # via boto3
 simple-salesforce==1.12.9
-    # via -r scripts/user_retirement/requirements/base.in
+    # via -r base.in
 simplejson==4.1.0
-    # via -r scripts/user_retirement/requirements/base.in
+    # via -r base.in
 six==1.17.0
     # via python-dateutil
 sqlparse==0.5.5
@@ -143,7 +143,7 @@ stevedore==5.7.0
 typing-extensions==4.15.0
     # via simple-salesforce
 unicodecsv==0.14.1
-    # via -r scripts/user_retirement/requirements/base.in
+    # via -r base.in
 uritemplate==4.2.0
     # via google-api-python-client
 urllib3==2.6.3
