@@ -7,61 +7,61 @@
 accessible-pygments==0.0.5
     # via pydata-sphinx-theme
 acid-xblock==0.4.1
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 aiohappyeyeballs==2.6.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   aiohttp
 aiohttp==3.13.5
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   geoip2
 aiosignal==1.4.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   aiohttp
 alabaster==1.0.0
     # via sphinx
 amqp==5.3.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   kombu
 analytics-python==1.4.post1
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 aniso8601==10.0.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-tincan-py35
     #   tincan
 annotated-types==0.7.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   pydantic
 anyio==4.13.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   httpx
 appdirs==1.4.4
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   fs
 asgiref==3.11.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   django
     #   django-cors-headers
     #   django-countries
 asn1crypto==1.5.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   snowflake-connector-python
 astroid==4.0.4
     # via
-    #   -c requirements/constraints.txt
+    #   -c ../constraints.txt
     #   sphinx-autoapi
 attrs==26.1.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   aiohttp
     #   edx-ace
     #   jsonschema
@@ -72,33 +72,33 @@ attrs==26.1.0
     #   referencing
 babel==2.18.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   enmerkar
     #   enmerkar-underscore
     #   pydata-sphinx-theme
     #   sphinx
 backoff==1.10.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   analytics-python
 bcrypt==5.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   paramiko
 beautifulsoup4==4.14.3
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   openedx-forum
     #   pydata-sphinx-theme
     #   pynliner
     #   xblocks-contrib
 billiard==4.2.4
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   celery
 bleach[css]==6.3.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-enterprise
     #   lti-consumer-xblock
     #   openedx-django-wiki
@@ -107,43 +107,43 @@ bleach[css]==6.3.0
     #   xblock-poll
 boto3==1.42.94
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   django-ses
     #   fs-s3fs
     #   ora2
     #   snowflake-connector-python
 botocore==1.42.94
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   boto3
     #   s3transfer
     #   snowflake-connector-python
 bracex==2.6
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   wcmatch
 bridgekeeper==0.9
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 cachecontrol==0.14.4
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   firebase-admin
 cachetools==7.0.6
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edxval
 camel-converter[pydantic]==5.1.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   meilisearch
 casbin-django-orm-adapter==1.7.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   openedx-authz
 celery==5.6.3
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/base.txt
+    #   -c ../constraints.txt
+    #   -r base.txt
     #   django-celery-results
     #   django-user-tasks
     #   edx-celeryutils
@@ -153,7 +153,7 @@ celery==5.6.3
     #   openedx-core
 certifi==2026.4.22
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   elasticsearch
     #   httpcore
     #   httpx
@@ -161,26 +161,26 @@ certifi==2026.4.22
     #   snowflake-connector-python
 cffi==2.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   cryptography
     #   pynacl
 chardet==7.4.3
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   encutils
     #   pysrt
 charset-normalizer==3.4.7
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   requests
     #   snowflake-connector-python
 chem==2.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   xblocks-contrib
 click==8.3.3
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   celery
     #   click-didyoumean
     #   click-plugins
@@ -190,30 +190,30 @@ click==8.3.3
     #   nltk
 click-didyoumean==0.3.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   celery
 click-plugins==1.1.1.2
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   celery
 click-repl==0.3.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   celery
 code-annotations==3.0.0
     # via
-    #   -r requirements/edx/base.txt
-    #   -r requirements/edx/doc.in
+    #   -r base.txt
+    #   -r doc.in
     #   edx-enterprise
     #   edx-toggles
 codejail-includes==2.0.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 crowdsourcehinter-xblock==1.0.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 cryptography==45.0.7
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/base.txt
+    #   -c ../constraints.txt
+    #   -r base.txt
     #   django-fernet-fields-v2
     #   edx-enterprise
     #   google-auth
@@ -225,13 +225,13 @@ cryptography==45.0.7
     #   snowflake-connector-python
 cssutils==2.14.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   pynliner
 deepmerge==2.0
     # via sphinxcontrib-openapi
 defusedxml==0.7.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   djangorestframework-xml
     #   ora2
     #   python3-openid
@@ -239,9 +239,9 @@ defusedxml==0.7.1
     #   xblocks-contrib
 django==5.2.13
     # via
-    #   -c requirements/common_constraints.txt
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/base.txt
+    #   -c ../common_constraints.txt
+    #   -c ../constraints.txt
+    #   -r base.txt
     #   casbin-django-orm-adapter
     #   django-appconf
     #   django-autocomplete-light
@@ -316,35 +316,35 @@ django==5.2.13
     #   xss-utils
 django-appconf==1.2.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   django-statici18n
 django-autocomplete-light==4.0.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 django-cache-memoize==0.2.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-enterprise
 django-celery-results==2.6.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 django-classy-tags==4.1.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   django-sekizai
 django-config-models==3.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-enterprise
     #   enterprise-integrated-channels
     #   lti-consumer-xblock
 django-cors-headers==4.9.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 django-countries==8.2.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-enterprise
 django-crum==0.7.9
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-django-utils
     #   edx-enterprise
     #   edx-proctoring
@@ -354,28 +354,28 @@ django-crum==0.7.9
     #   super-csv
 django-fernet-fields-v2==0.9
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-enterprise
     #   enterprise-integrated-channels
 django-filter==25.2
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-enterprise
     #   lti-consumer-xblock
 django-ipware==7.0.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-enterprise
     #   edx-proctoring
 django-js-asset==3.1.2
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   django-mptt
 django-method-override==1.0.4
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 django-model-utils==5.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   django-user-tasks
     #   edx-bulk-grades
     #   edx-celeryutils
@@ -393,42 +393,42 @@ django-model-utils==5.0.0
     #   super-csv
 django-mptt==0.18.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   openedx-django-wiki
 django-multi-email-field==0.8.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-enterprise
 django-mysql==4.19.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 django-oauth-toolkit==1.7.1
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/base.txt
+    #   -c ../constraints.txt
+    #   -r base.txt
     #   edx-enterprise
     #   enterprise-integrated-channels
 django-object-actions==5.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-enterprise
     #   enterprise-integrated-channels
 django-pipeline==4.1.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 django-push-notifications==3.3.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-ace
 django-ratelimit==4.1.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 django-sekizai==4.1.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   openedx-django-wiki
 django-ses==4.7.2
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 django-simple-history==3.11.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-enterprise
     #   edx-organizations
     #   edx-proctoring
@@ -436,19 +436,19 @@ django-simple-history==3.11.0
     #   ora2
 django-statici18n==2.7.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   lti-consumer-xblock
     #   xblock-drag-and-drop-v2
     #   xblock-poll
 django-storages==1.14.6
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edxval
 django-user-tasks==4.0.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 django-waffle==5.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-django-utils
     #   edx-drf-extensions
     #   edx-enterprise
@@ -457,11 +457,11 @@ django-waffle==5.0.0
     #   openedx-authz
 django-webpack-loader==3.2.3
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-proctoring
 djangorestframework==3.17.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   django-config-models
     #   django-user-tasks
     #   drf-jwt
@@ -481,11 +481,11 @@ djangorestframework==3.17.1
     #   super-csv
 djangorestframework-xml==2.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-enterprise
 dnspython==2.8.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   pymongo
 docutils==0.22.4
     # via
@@ -493,56 +493,56 @@ docutils==0.22.4
     #   sphinx
     #   sphinx-mdinclude
 done-xblock==3.0.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 drf-jwt==1.19.2
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-drf-extensions
 drf-spectacular==0.29.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 drf-yasg==1.21.15
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   django-user-tasks
     #   edx-api-doc-tools
 edx-ace==1.15.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 edx-api-doc-tools==3.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   openedx-authz
 edx-auth-backends==5.0.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 edx-bulk-grades==2.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   staff-graded-xblock
 edx-ccx-keys==2.0.2
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   lti-consumer-xblock
     #   openedx-authz
     #   openedx-events
 edx-celeryutils==2.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   super-csv
 edx-codejail==4.1.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   xblocks-contrib
 edx-completion==5.0.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 edx-django-release-util==1.5.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-submissions
     #   edxval
 edx-django-sites-extensions==6.0.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 edx-django-utils==8.0.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   django-config-models
     #   edx-ace
     #   edx-auth-backends
@@ -562,7 +562,7 @@ edx-django-utils==8.0.1
     #   xblocks-contrib
 edx-drf-extensions==10.6.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-completion
     #   edx-enterprise
     #   edx-organizations
@@ -575,21 +575,21 @@ edx-drf-extensions==10.6.0
     #   openedx-core
 edx-enterprise==7.0.7
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/base.txt
+    #   -c ../constraints.txt
+    #   -r base.txt
 edx-event-bus-kafka==6.1.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 edx-event-bus-redis==1.0.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 edx-i18n-tools==2.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   ora2
 edx-milestones==2.0.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 edx-opaque-keys[django]==4.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-bulk-grades
     #   edx-ccx-keys
     #   edx-completion
@@ -608,40 +608,40 @@ edx-opaque-keys[django]==4.0.0
     #   xblocks-contrib
 edx-organizations==8.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   openedx-authz
     #   openedx-core
 edx-proctoring==5.2.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 edx-rbac==3.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-enterprise
     #   enterprise-integrated-channels
 edx-rest-api-client==7.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-enterprise
     #   edx-proctoring
     #   enterprise-integrated-channels
 edx-search==5.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   openedx-forum
 edx-sga==0.28.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 edx-submissions==4.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   ora2
     #   xblocks-contrib
 edx-tincan-py35==2.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   enterprise-integrated-channels
 edx-toggles==6.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-auth-backends
     #   edx-completion
     #   edx-enterprise
@@ -654,163 +654,163 @@ edx-toggles==6.0.0
     #   xblocks-contrib
 edx-when==4.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-proctoring
 edxval==4.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   xblocks-contrib
 elasticsearch==7.9.1
     # via
-    #   -c requirements/common_constraints.txt
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/base.txt
+    #   -c ../common_constraints.txt
+    #   -c ../constraints.txt
+    #   -r base.txt
     #   edx-search
     #   openedx-forum
 encutils==1.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   cssutils
 enmerkar==0.7.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   enmerkar-underscore
 enmerkar-underscore==2.4.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 enterprise-integrated-channels==0.1.57
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 event-tracking==4.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-completion
     #   edx-proctoring
     #   edx-search
 fastavro==1.12.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   openedx-events
 filelock==3.29.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   snowflake-connector-python
 firebase-admin==7.4.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-ace
 frozenlist==1.8.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   aiohttp
     #   aiosignal
 fs==2.4.16
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   fs-s3fs
     #   openedx-django-pyfs
     #   xblock
     #   xblocks-contrib
 fs-s3fs==1.1.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   openedx-django-pyfs
 geoip2==5.2.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 gitdb==4.0.12
     # via gitpython
 gitpython==3.1.47
-    # via -r requirements/edx/doc.in
+    # via -r doc.in
 glob2==0.7
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 google-api-core[grpc]==2.30.3
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   firebase-admin
     #   google-cloud-core
     #   google-cloud-firestore
     #   google-cloud-storage
 google-auth==2.49.2
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   google-api-core
     #   google-cloud-core
     #   google-cloud-firestore
     #   google-cloud-storage
 google-cloud-core==2.5.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   google-cloud-firestore
     #   google-cloud-storage
 google-cloud-firestore==2.27.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   firebase-admin
 google-cloud-storage==3.10.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   firebase-admin
 google-crc32c==1.8.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   google-cloud-storage
     #   google-resumable-media
 google-resumable-media==2.8.2
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   google-cloud-storage
 googleapis-common-protos==1.74.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   google-api-core
     #   grpcio-status
 grpcio==1.80.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   google-api-core
     #   google-cloud-firestore
     #   grpcio-status
 grpcio-status==1.80.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   google-api-core
 gunicorn==25.3.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 h11==0.16.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   httpcore
 h2==4.3.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   httpx
 help-tokens==4.0.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 hpack==4.1.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   h2
 html5lib==1.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   ora2
     #   xblocks-contrib
 httpcore==1.0.9
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   httpx
 httpx[http2]==0.28.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   firebase-admin
     #   typesense
 hyperframe==6.1.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   h2
 icalendar==7.0.3
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 idna==3.13
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   anyio
     #   httpx
     #   optimizely-sdk
@@ -820,44 +820,44 @@ idna==3.13
 imagesize==2.0.0
     # via sphinx
 importlib-metadata==9.0.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 inflection==0.5.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   drf-spectacular
     #   drf-yasg
 invoke==3.0.3
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   paramiko
 ipaddress==1.0.23
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 isodate==0.7.2
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   python3-saml
 jinja2==3.1.6
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   code-annotations
     #   sphinx
     #   sphinx-autoapi
 jmespath==1.1.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   boto3
     #   botocore
 joblib==1.5.3
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   nltk
 jsondiff==2.2.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-enterprise
 jsonfield==3.2.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-celeryutils
     #   edx-enterprise
     #   edx-proctoring
@@ -867,38 +867,38 @@ jsonfield==3.2.0
     #   ora2
 jsonschema==4.26.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   drf-spectacular
     #   optimizely-sdk
     #   sphinxcontrib-openapi
 jsonschema-specifications==2025.9.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   jsonschema
 jwcrypto==1.5.7
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   django-oauth-toolkit
     #   pylti1p3
 kombu==5.6.2
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   celery
 laboratory==1.0.2
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 lazy==1.6
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   acid-xblock
     #   lti-consumer-xblock
     #   ora2
     #   xblock
 lti-consumer-xblock==11.0.1
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 lxml[html-clean]==5.3.2
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/base.txt
+    #   -c ../constraints.txt
+    #   -r base.txt
     #   edx-enterprise
     #   edx-i18n-tools
     #   edxval
@@ -913,26 +913,26 @@ lxml[html-clean]==5.3.2
     #   xmlsec
 lxml-html-clean==0.4.4
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   lxml
 mailsnake==1.6.4
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 mako==1.3.11
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   acid-xblock
     #   lti-consumer-xblock
     #   xblock
     #   xblock-utils
 markdown==3.10.2
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   openedx-django-wiki
     #   staff-graded-xblock
     #   xblock-poll
 markupsafe==3.0.3
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   chem
     #   jinja2
     #   mako
@@ -941,55 +941,55 @@ markupsafe==3.0.3
     #   xblocks-contrib
 maxminddb==3.1.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   geoip2
 meilisearch==0.41.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-search
-mistune==3.2.0
+mistune==3.3.0
     # via sphinx-mdinclude
 mongoengine==0.29.3
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 monotonic==1.6
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   analytics-python
 more-itertools==11.0.2
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   cssutils
 mpmath==1.3.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   sympy
 msgpack==1.1.2
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   cachecontrol
 multidict==6.7.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   aiohttp
     #   yarl
 mysqlclient==2.2.8
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   openedx-forum
 nh3==0.3.4
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   xblocks-contrib
 nltk==3.9.4
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   chem
 nodeenv==1.10.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 numpy==1.26.4
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/base.txt
+    #   -c ../constraints.txt
+    #   -r base.txt
     #   chem
     #   openedx-calc
     #   scipy
@@ -997,42 +997,42 @@ numpy==1.26.4
     #   xblocks-contrib
 oauthlib==3.3.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   django-oauth-toolkit
     #   lti-consumer-xblock
     #   requests-oauthlib
     #   social-auth-core
     #   xblocks-contrib
 olxcleaner==0.3.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 openedx-atlas==0.7.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-enterprise
     #   enterprise-integrated-channels
     #   openedx-authz
     #   openedx-forum
 openedx-authz==1.14.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 openedx-calc==5.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   xblocks-contrib
 openedx-core==0.44.0
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/base.txt
+    #   -c ../constraints.txt
+    #   -r base.txt
 openedx-django-pyfs==4.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   xblock
 openedx-django-require==3.0.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 openedx-django-wiki==3.1.1
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 openedx-events==11.2.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-enterprise
     #   edx-event-bus-kafka
     #   edx-event-bus-redis
@@ -1043,19 +1043,19 @@ openedx-events==11.2.0
     #   ora2
 openedx-filters==3.1.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-enterprise
     #   lti-consumer-xblock
     #   ora2
 openedx-forum==0.4.1
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 optimizely-sdk==5.4.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 ora2==7.0.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 packaging==26.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   drf-yasg
     #   gunicorn
     #   kombu
@@ -1064,60 +1064,60 @@ packaging==26.1
     #   wheel
 paramiko==4.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-enterprise
 path==16.11.0
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/base.txt
+    #   -c ../constraints.txt
+    #   -r base.txt
     #   edx-i18n-tools
     #   path-py
     #   xblocks-contrib
 path-py==12.5.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-enterprise
     #   ora2
     #   staff-graded-xblock
 pgpy==0.6.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-enterprise
 picobox==4.0.0
     # via sphinxcontrib-openapi
 piexif==1.1.3
-    # via -r requirements/edx/base.txt
-pillow==12.2.0
+    # via -r base.txt
+pillow==12.3.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-enterprise
     #   edx-organizations
     #   edxval
 platformdirs==4.9.6
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   snowflake-connector-python
 polib==1.2.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-i18n-tools
 prompt-toolkit==3.0.52
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   click-repl
 propcache==0.4.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   aiohttp
     #   yarl
 proto-plus==1.27.2
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   google-api-core
     #   google-cloud-firestore
 protobuf==6.33.6
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   google-api-core
     #   google-cloud-firestore
     #   googleapis-common-protos
@@ -1125,42 +1125,42 @@ protobuf==6.33.6
     #   proto-plus
 psutil==7.2.2
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-django-utils
 psycopg2-binary==2.9.12
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 pyasn1==0.6.3
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   pgpy
     #   pyasn1-modules
 pyasn1-modules==0.4.2
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   google-auth
 pycasbin==2.8.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   casbin-django-orm-adapter
     #   openedx-authz
 pycountry==26.2.16
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 pycparser==3.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   cffi
 pycryptodomex==3.23.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-proctoring
     #   lti-consumer-xblock
 pydantic==2.13.3
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   camel-converter
 pydantic-core==2.46.3
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   pydantic
 pydata-sphinx-theme==0.16.1
     # via sphinx-book-theme
@@ -1172,7 +1172,7 @@ pygments==2.20.0
     #   sphinx-mdinclude
 pyjwt[crypto]==2.12.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   drf-jwt
     #   edx-auth-backends
     #   edx-drf-extensions
@@ -1185,48 +1185,48 @@ pyjwt[crypto]==2.12.1
     #   social-auth-core
 pylatexenc==2.10
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   olxcleaner
 pylti1p3==2.0.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 pymemcache==4.0.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 pymongo==4.4.0
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/base.txt
+    #   -c ../constraints.txt
+    #   -r base.txt
     #   edx-opaque-keys
     #   event-tracking
     #   mongoengine
     #   openedx-forum
 pynacl==1.6.2
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-django-utils
     #   paramiko
 pynliner==0.8.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 pyopenssl==25.3.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   snowflake-connector-python
 pyparsing==3.3.2
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   chem
     #   openedx-calc
     #   xblocks-contrib
 pyrsistent==0.20.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   optimizely-sdk
 pysrt==1.1.2
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edxval
 python-dateutil==2.9.0.post0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   analytics-python
     #   botocore
     #   celery
@@ -1239,25 +1239,25 @@ python-dateutil==2.9.0.post0
     #   xblock
 python-ipware==3.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   django-ipware
 python-slugify==8.0.4
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   code-annotations
 python-swiftclient==4.10.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   ora2
 python3-openid==3.2.0 ; python_version >= "3"
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   social-auth-core
 python3-saml==1.16.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 pytz==2026.1.post1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   drf-yasg
     #   edx-completion
     #   edx-enterprise
@@ -1273,10 +1273,10 @@ pytz==2026.1.post1
     #   xblock
     #   xblocks-contrib
 pyuca==1.2
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 pyyaml==6.0.3
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   code-annotations
     #   drf-spectacular
     #   drf-yasg
@@ -1288,26 +1288,26 @@ pyyaml==6.0.3
     #   xblock
 random2==1.0.2
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   xblocks-contrib
 recommender-xblock==5.0.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 redis==7.4.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   walrus
 referencing==0.37.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   jsonschema
     #   jsonschema-specifications
 regex==2026.4.4
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   nltk
 requests==2.33.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   analytics-python
     #   cachecontrol
     #   django-oauth-toolkit
@@ -1335,48 +1335,48 @@ requests==2.33.1
     #   xblocks-contrib
 requests-oauthlib==2.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   social-auth-core
 roman-numerals==4.1.0
     # via sphinx
 rpds-py==0.30.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   jsonschema
     #   referencing
 rules==3.5
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-enterprise
     #   edx-proctoring
     #   openedx-core
 s3transfer==0.16.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   boto3
 sailthru-client==2.2.3
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-ace
 scipy==1.17.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   chem
 semantic-version==2.10.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-drf-extensions
 shapely==2.1.2
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   xblocks-contrib
 simpleeval==1.0.7
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   pycasbin
 simplejson==4.1.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   sailthru-client
     #   super-csv
     #   xblock
@@ -1384,7 +1384,7 @@ simplejson==4.1.0
     #   xblocks-contrib
 six==1.17.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   analytics-python
     #   crowdsourcehinter-xblock
     #   edx-ace
@@ -1401,7 +1401,7 @@ six==1.17.0
     #   python-dateutil
 slumber==0.7.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-bulk-grades
     #   edx-enterprise
     #   enterprise-integrated-channels
@@ -1411,35 +1411,35 @@ snowballstemmer==3.0.1
     # via sphinx
 snowflake-connector-python==4.3.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-enterprise
     #   enterprise-integrated-channels
 social-auth-app-django==5.4.1
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/base.txt
+    #   -c ../constraints.txt
+    #   -r base.txt
     #   edx-auth-backends
     #   edx-enterprise
 social-auth-core==4.8.7
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-auth-backends
     #   social-auth-app-django
 sorl-thumbnail==13.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   openedx-django-wiki
 sortedcontainers==2.4.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   snowflake-connector-python
 soupsieve==2.8.3
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   beautifulsoup4
 sphinx==9.1.0
     # via
-    #   -r requirements/edx/doc.in
+    #   -r doc.in
     #   pydata-sphinx-theme
     #   sphinx-autoapi
     #   sphinx-book-theme
@@ -1451,16 +1451,16 @@ sphinx==9.1.0
     #   sphinxext-rediraffe
 sphinx-autoapi==3.6.0
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/doc.in
+    #   -c ../constraints.txt
+    #   -r doc.in
 sphinx-book-theme==1.2.0
-    # via -r requirements/edx/doc.in
+    # via -r doc.in
 sphinx-design==0.7.0
-    # via -r requirements/edx/doc.in
+    # via -r doc.in
 sphinx-mdinclude==0.6.2
     # via sphinxcontrib-openapi
 sphinx-reredirects==1.1.0
-    # via -r requirements/edx/doc.in
+    # via -r doc.in
 sphinxcontrib-applehelp==2.0.0
     # via sphinx
 sphinxcontrib-devhelp==2.0.0
@@ -1472,22 +1472,22 @@ sphinxcontrib-httpdomain==2.0.0
 sphinxcontrib-jsmath==1.0.1
     # via sphinx
 sphinxcontrib-openapi==0.9.0
-    # via -r requirements/edx/doc.in
+    # via -r doc.in
 sphinxcontrib-qthelp==2.0.0
     # via sphinx
 sphinxcontrib-serializinghtml==2.0.0
     # via sphinx
 sphinxext-rediraffe==0.3.0
-    # via -r requirements/edx/doc.in
+    # via -r doc.in
 sqlparse==0.5.5
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   django
 staff-graded-xblock==4.0.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 stevedore==5.7.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   code-annotations
     #   edx-ace
     #   edx-django-utils
@@ -1495,45 +1495,45 @@ stevedore==5.7.0
     #   edx-opaque-keys
 super-csv==5.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-bulk-grades
 sympy==1.14.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   openedx-calc
 testfixtures==11.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-enterprise
 text-unidecode==1.3
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   python-slugify
 tincan==1.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-enterprise
 tinycss2==1.4.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   bleach
 tomlkit==0.14.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   openedx-core
     #   snowflake-connector-python
 tqdm==4.67.3
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   nltk
 typesense==2.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-search
     #   openedx-forum
 typing-extensions==4.15.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   aiosignal
     #   anyio
     #   beautifulsoup4
@@ -1553,60 +1553,60 @@ typing-extensions==4.15.0
     #   typing-inspection
 typing-inspection==0.4.2
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   pydantic
 tzdata==2026.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   icalendar
     #   kombu
 tzlocal==5.3.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   celery
 unicodecsv==0.14.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-enterprise
     #   enterprise-integrated-channels
 unicodeit==0.7.5
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 uritemplate==4.2.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   drf-spectacular
     #   drf-yasg
 urllib3==2.6.3
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   botocore
     #   elasticsearch
     #   requests
 vine==5.1.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   amqp
     #   celery
     #   kombu
 voluptuous==0.16.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   ora2
 walrus==0.9.8
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-event-bus-redis
 wcmatch==10.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   pycasbin
 wcwidth==0.6.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   prompt-toolkit
 web-fragments==4.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   crowdsourcehinter-xblock
     #   edx-sga
     #   staff-graded-xblock
@@ -1615,26 +1615,26 @@ web-fragments==4.0.0
     #   xblocks-contrib
 webencodings==0.5.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   bleach
     #   html5lib
     #   tinycss2
 webob==1.8.9
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   xblock
     #   xblocks-contrib
 wheel==0.47.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   django-pipeline
 wrapt==2.1.2
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   xblocks-contrib
 xblock[django]==6.1.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   acid-xblock
     #   crowdsourcehinter-xblock
     #   done-xblock
@@ -1649,32 +1649,32 @@ xblock[django]==6.1.0
     #   xblock-utils
     #   xblocks-contrib
 xblock-drag-and-drop-v2==5.0.5
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 xblock-google-drive==0.8.2
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 xblock-poll==1.15.1
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 xblock-utils==4.0.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   edx-sga
     #   xblock-poll
 xblocks-contrib==0.16.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 xmlsec==1.3.14
     # via
-    #   -c requirements/constraints.txt
-    #   -r requirements/edx/base.txt
+    #   -c ../constraints.txt
+    #   -r base.txt
     #   python3-saml
 xss-utils==1.0.0
-    # via -r requirements/edx/base.txt
+    # via -r base.txt
 yarl==1.23.0
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   aiohttp
 zipp==3.23.1
     # via
-    #   -r requirements/edx/base.txt
+    #   -r base.txt
     #   importlib-metadata
 
 # The following packages are considered to be unsafe in a requirements file:
