@@ -60,7 +60,7 @@ openedx-calc==4.0.2
     # via -r requirements/edx-sandbox/base.in
 packaging==25.0
     # via matplotlib
-pillow==12.0.0
+pillow==12.3.0
     # via matplotlib
 pycparser==2.23
     # via cffi
