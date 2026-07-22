@@ -15,7 +15,7 @@
 
 # Date: 2025-10-07
 # Stay on LTS version, remove once this is added to common constraint
-Django<6.0
+Django<7.0
 
 # Date: 2026-01-13
 # We would normally pin celery to <6.0.0 to avoid auto-updating across a major
